@@ -1,0 +1,23 @@
+.list-category{
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #181515;
+  margin-bottom: 10px;
+  text-align: center;
+  border: 3px solid;
+  border-radius: 5px;
+  background-color: aquamarine;
+}
+
+.list-items{
+  font-size: 2em;
+  color: #3b3a3a;
+  margin: 0;
+  text-align: center;
+}
+
+/* applying a hover effect */
+.list-itema li:hover{
+  color: thistle;
+  cursor: pointer;
+}

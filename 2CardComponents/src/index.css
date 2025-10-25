@@ -1,0 +1,34 @@
+
+/* Select the card class */
+.card{
+  border: 1px solid hsl(0, 0%, 80%); /* Light gray border */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 5px 5px 5px hsl(0, 0%, 0%, 0.1); 
+                      /* First value is horizontal 
+                        offset, second is vertical,
+                        third is for blur/shadow radius */
+  padding: 20px; /* Padding is space between padding and border */
+  margin: 10px; /* Margin is space outside border */
+  text-align: center; /* Center the text */
+  max-width: 250px; /* Max width of card */
+  display: inline-block; /* Set it to inline block so if we have more cards
+                          it will fit in the container */
+}
+
+.card .card-image{
+  max-width: 60%;
+  height: auto; /* So it automatically resizes */
+  border-radius: 50%; /* Make it a circle */
+  margin-bottom: 10px; /* Space between image and text */
+}
+
+.card .card-title{
+  font-family: Arial, sans-serif; /* Set font to arial, sans for backup */
+  margin: 0; /* Remove default margin */
+  color: hsl(0, 0%, 20%);
+}
+
+.card .card-text{
+  font-family: Arial, sans-serif; /**/
+  color: hsl(0, 0%, 30%);
+}
